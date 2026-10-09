@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="example.order.ArchitectureRulesTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-09T18:26:58.014Z" hostname="4b3b43b5f654" time="0.099">
+  <properties/>
+  <testcase name="domainMustRemainPure()" classname="example.order.ArchitectureRulesTest" time="0.089"/>
+  <testcase name="importCoverage()" classname="example.order.ArchitectureRulesTest" time="0.003"/>
+  <testcase name="webMustNotDependOnInfrastructure()" classname="example.order.ArchitectureRulesTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>

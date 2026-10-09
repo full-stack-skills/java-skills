@@ -1,0 +1,30 @@
+{
+  "command": [
+    "./gradlew",
+    "clean",
+    "test",
+    "--tests",
+    "example.order.ArchitectureRulesTest",
+    "--rerun-tasks",
+    "--no-build-cache"
+  ],
+  "cwd": "/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service",
+  "exit": 1,
+  "started_epoch": 1791570302.106107,
+  "elapsed": 6.451775789260864,
+  "xml": [],
+  "sha256": {
+    "architecture-contract.md": "366eea9462abf229b243beb9fad36a6c29854811e15ec0f92312b8dde83c628d",
+    "build.gradle": "01ff043800f6bb7eb0e47e066072abda34466e61011a666294c18b4d07801cb2",
+    "gradle/wrapper/gradle-wrapper.jar": "7d3a4ac4de1c32b59bc6a4eb8ecb8e612ccd0cf1ae1e99f66902da64df296172",
+    "gradle/wrapper/gradle-wrapper.properties": "9208d29bbbb0c64500c3589a0121a2e4122ed317383c7806ac71c3a155c605eb",
+    "gradlew": "b187b4c52e749f5760afdd6fadc31b2a98ad35fb249bf0dff03b72650f320409",
+    "gradlew.bat": "1d297e00bd21de3ace22b4d7f2de1f9dfa858883d66bbf7c1ccbecccec8f4f3b",
+    "settings.gradle": "44b5f9cdd34576b965bce55a4c3ff6115640338f5858c1c4674d7c2f0afeeec5",
+    "src/main/java/example/order/application/OrderService.java": "21a8055e3e6ce0361f610a97832dc595ba90092fefb4b48fdc8fbbc5e525ac0c",
+    "src/main/java/example/order/domain/Order.java": "e48927b5833b35e63b6134123eaad667a418d3ead3f5f66deefe3639b6876f2e",
+    "src/main/java/example/order/infrastructure/JdbcOrderRepository.java": "097e7edbc91215a32bacdc84fe06cf52c7901d626e2f7ec7c57c6856d658213f",
+    "src/main/java/example/order/web/OrderController.java": "f53323827dcf1ffddc128969795d19dbd44a64384968dd0af21ccc7a2454f7f9",
+    "src/test/java/example/order/ArchitectureRulesTest.java": "07de3e8dc50fcc1981a3d10c748371212e62e3432d0fea8e01a4921199e21291"
+  }
+}

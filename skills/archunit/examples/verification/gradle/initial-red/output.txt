@@ -1,0 +1,161 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :clean UP-TO-DATE
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+
+> Task :compileTestJava FAILED
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:3: error: package com.tngtech.archunit.core.domain does not exist
+import com.tngtech.archunit.core.domain.JavaClasses;
+                                       ^
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:4: error: package com.tngtech.archunit.core.importer does not exist
+import com.tngtech.archunit.core.importer.ClassFileImporter;
+                                         ^
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:5: error: package com.tngtech.archunit.core.importer does not exist
+import com.tngtech.archunit.core.importer.ImportOption;
+                                         ^
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:6: error: package org.junit.jupiter.api does not exist
+import org.junit.jupiter.api.Test;
+                            ^
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:9: error: package org.junit.jupiter.api does not exist
+import static org.junit.jupiter.api.Assertions.assertEquals;
+                                   ^
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:9: error: static import only from classes and interfaces
+import static org.junit.jupiter.api.Assertions.assertEquals;
+^
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:10: error: package com.tngtech.archunit.lang.syntax does not exist
+import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.classes;
+                                              ^
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:10: error: static import only from classes and interfaces
+import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.classes;
+^
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:11: error: package com.tngtech.archunit.lang.syntax does not exist
+import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
+                                              ^
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:11: error: static import only from classes and interfaces
+import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
+^
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:14: error: cannot find symbol
+    private static final JavaClasses PRODUCTION = new ClassFileImporter()
+                         ^
+  symbol:   class JavaClasses
+  location: class ArchitectureRulesTest
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:18: error: cannot find symbol
+    @Test void importCoverage() {
+     ^
+  symbol:   class Test
+  location: class ArchitectureRulesTest
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:26: error: cannot find symbol
+    @Test void webMustNotDependOnInfrastructure() {
+     ^
+  symbol:   class Test
+  location: class ArchitectureRulesTest
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:33: error: cannot find symbol
+    @Test void domainMustRemainPure() {
+     ^
+  symbol:   class Test
+  location: class ArchitectureRulesTest
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:15: error: package ImportOption does not exist
+        .withImportOption(ImportOption.Predefined.DO_NOT_INCLUDE_TESTS)
+                                      ^
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:14: error: cannot find symbol
+    private static final JavaClasses PRODUCTION = new ClassFileImporter()
+                                                      ^
+  symbol:   class ClassFileImporter
+  location: class ArchitectureRulesTest
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:27: error: cannot find symbol
+        noClasses().that().resideInAPackage("example.order.web..")
+        ^
+  symbol:   method noClasses()
+  location: class ArchitectureRulesTest
+/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:34: error: cannot find symbol
+        classes().that().resideInAPackage("example.order.domain..")
+        ^
+  symbol:   method classes()
+  location: class ArchitectureRulesTest
+18 errors
+
+[Incubating] Problems report is available at: file:///workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileTestJava'.
+> Compilation failed; see the compiler output below.
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:9: error: static import only from classes and interfaces
+  import static org.junit.jupiter.api.Assertions.assertEquals;
+  ^
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:10: error: static import only from classes and interfaces
+  import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.classes;
+  ^
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:11: error: static import only from classes and interfaces
+  import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
+  ^
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:14: error: cannot find symbol
+      private static final JavaClasses PRODUCTION = new ClassFileImporter()
+                           ^
+    symbol:   class JavaClasses
+    location: class ArchitectureRulesTest
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:18: error: cannot find symbol
+      @Test void importCoverage() {
+       ^
+    symbol:   class Test
+    location: class ArchitectureRulesTest
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:26: error: cannot find symbol
+      @Test void webMustNotDependOnInfrastructure() {
+       ^
+    symbol:   class Test
+    location: class ArchitectureRulesTest
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:33: error: cannot find symbol
+      @Test void domainMustRemainPure() {
+       ^
+    symbol:   class Test
+    location: class ArchitectureRulesTest
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:14: error: cannot find symbol
+      private static final JavaClasses PRODUCTION = new ClassFileImporter()
+                                                        ^
+    symbol:   class ClassFileImporter
+    location: class ArchitectureRulesTest
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:27: error: cannot find symbol
+          noClasses().that().resideInAPackage("example.order.web..")
+          ^
+    symbol:   method noClasses()
+    location: class ArchitectureRulesTest
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:34: error: cannot find symbol
+          classes().that().resideInAPackage("example.order.domain..")
+          ^
+    symbol:   method classes()
+    location: class ArchitectureRulesTest
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:3: error: package com.tngtech.archunit.core.domain does not exist
+  import com.tngtech.archunit.core.domain.JavaClasses;
+                                         ^
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:4: error: package com.tngtech.archunit.core.importer does not exist
+  import com.tngtech.archunit.core.importer.ClassFileImporter;
+                                           ^
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:5: error: package com.tngtech.archunit.core.importer does not exist
+  import com.tngtech.archunit.core.importer.ImportOption;
+                                           ^
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:6: error: package org.junit.jupiter.api does not exist
+  import org.junit.jupiter.api.Test;
+                              ^
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:9: error: package org.junit.jupiter.api does not exist
+  import static org.junit.jupiter.api.Assertions.assertEquals;
+                                     ^
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:10: error: package com.tngtech.archunit.lang.syntax does not exist
+  import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.classes;
+                                                ^
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:11: error: package com.tngtech.archunit.lang.syntax does not exist
+  import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
+                                                ^
+  /workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/src/test/java/example/order/ArchitectureRulesTest.java:15: error: package ImportOption does not exist
+          .withImportOption(ImportOption.Predefined.DO_NOT_INCLUDE_TESTS)
+                                        ^
+  18 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 6s
+3 actionable tasks: 2 executed, 1 up-to-date

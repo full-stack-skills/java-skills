@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="example.order.ArchitectureRulesTest" tests="3" skipped="0" failures="1" errors="0" timestamp="2026-10-09T18:25:54.661Z" hostname="4b3b43b5f654" time="0.051">
+  <properties/>
+  <testcase name="domainMustRemainPure()" classname="example.order.ArchitectureRulesTest" time="0.039"/>
+  <testcase name="importCoverage()" classname="example.order.ArchitectureRulesTest" time="0.003"/>
+  <testcase name="webMustNotDependOnInfrastructure()" classname="example.order.ArchitectureRulesTest" time="0.008">
+    <failure message="java.lang.AssertionError: Architecture Violation [Priority: MEDIUM] - Rule 'ARCH-JAVA-001 web must not depend on infrastructure' was violated (2 times):&#10;Constructor &lt;example.order.web.OrderController.&lt;init&gt;()&gt; calls constructor &lt;example.order.infrastructure.JdbcOrderRepository.&lt;init&gt;()&gt; in (OrderController.java:6)&#10;Field &lt;example.order.web.OrderController.forbidden&gt; has type &lt;example.order.infrastructure.JdbcOrderRepository&gt; in (OrderController.java:0)" type="java.lang.AssertionError">java.lang.AssertionError: Architecture Violation [Priority: MEDIUM] - Rule 'ARCH-JAVA-001 web must not depend on infrastructure' was violated (2 times):
+Constructor &lt;example.order.web.OrderController.&lt;init&gt;()&gt; calls constructor &lt;example.order.infrastructure.JdbcOrderRepository.&lt;init&gt;()&gt; in (OrderController.java:6)
+Field &lt;example.order.web.OrderController.forbidden&gt; has type &lt;example.order.infrastructure.JdbcOrderRepository&gt; in (OrderController.java:0)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.assertNoViolation(ArchRule.java:94)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.check(ArchRule.java:86)
+	at com.tngtech.archunit.lang.ArchRule$Factory$SimpleArchRule.check(ArchRule.java:165)
+	at example.order.ArchitectureRulesTest.webMustNotDependOnInfrastructure(ArchitectureRulesTest.java:30)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>

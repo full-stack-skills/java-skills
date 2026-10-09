@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="example.order.ArchitectureRulesTest" tests="3" skipped="0" failures="1" errors="0" timestamp="2026-10-09T18:26:49.642Z" hostname="4b3b43b5f654" time="0.068">
+  <properties/>
+  <testcase name="domainMustRemainPure()" classname="example.order.ArchitectureRulesTest" time="0.046"/>
+  <testcase name="importCoverage()" classname="example.order.ArchitectureRulesTest" time="0.008">
+    <failure message="org.opentest4j.AssertionFailedError: Import coverage must include all four production classes and no tests ==&gt; expected: &lt;[example.order.application.OrderService, example.order.web.OrderController, example.order.infrastructure.JdbcOrderRepository, example.order.domain.Order]&gt; but was: &lt;[example.order.web.OrderController, example.order.domain.Order, example.order.application.OrderService]&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Import coverage must include all four production classes and no tests ==&gt; expected: &lt;[example.order.application.OrderService, example.order.web.OrderController, example.order.infrastructure.JdbcOrderRepository, example.order.domain.Order]&gt; but was: &lt;[example.order.web.OrderController, example.order.domain.Order, example.order.application.OrderService]&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at app//example.order.ArchitectureRulesTest.importCoverage(ArchitectureRulesTest.java:19)
+	at java.base@21.0.12.1/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.12.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.12.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="webMustNotDependOnInfrastructure()" classname="example.order.ArchitectureRulesTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>

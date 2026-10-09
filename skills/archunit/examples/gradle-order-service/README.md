@@ -1,0 +1,16 @@
+# Gradle order architecture example
+
+Run with JDK21 and the checked-in Gradle8.14.3 wrapper:
+
+```sh
+./gradlew clean test --tests 'example.order.ArchitectureRulesTest' --rerun-tasks --no-build-cache
+./gradlew clean test --rerun-tasks --no-build-cache
+```
+
+The three Jupiter tests assert exact production imports (all four classes, no test classes), ARCH-JAVA-001 web→infrastructure prohibition, and ARCH-JAVA-002 domain purity. See [contract](architecture-contract.md), [pins and verification matrix](../../references/compatibility.md) and [actual evidence](../verification/gradle/README.md). Rules are scoped to this example, not automatically imposed on other projects.
+
+`build.gradle` configures `useJUnitPlatform()`, BOM-managed launcher/engine, `ignoreFailures=false`, unmatched-filter failure and zero-execution failure. A separate prerequisite rejects absent test sources even when the test task would otherwise be `NO-SOURCE`. Evidence still requires fresh XML and coverage; cached/up-to-date/skipped work is insufficient.
+
+Add one real field plus constructor call using `JdbcOrderRepository` to OrderController. `./gradlew clean compileJava` must succeed, then the original targeted test must fail ARCH-JAVA-001. Remove just that field and rerun. Clear `build/test-results/test` before each evidence run and preserve results by phase.
+
+The saved Linux run reuses Debian OpenJDK21.0.12.1 and `GRADLE_USER_HOME=/workspace/guard-toolchain/gradle/fixture-home`. Its `GRADLE_OPTS` select a single worker, disable persistent daemon use and supply this environment's HTTP/HTTPS proxy; no proxy or local absolute path is embedded in the build. The official Gradle8.14.3 distribution was already installed, checksum verified, and linked into the wrapper's expected cache directory to avoid a duplicate download. The shipped wrapper retains its official HTTPS distribution URL and SHA-256. Initial wrapper-generation URL validation failed in this environment; generation retried against the official downloads endpoint without that generation-time request. The committed properties restore `validateDistributionUrl=true`; original logs are retained. Windows bootstrap and clean-network wrapper download are unverified.

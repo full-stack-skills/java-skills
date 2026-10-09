@@ -1,0 +1,29 @@
+plugins { id 'java' }
+repositories { mavenCentral() }
+java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
+tasks.withType(JavaCompile).configureEach { options.release = 21 }
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'com.tngtech.archunit:archunit:1.4.1'
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+// This separate prerequisite still executes when Test would otherwise be NO-SOURCE.
+def requireTestSources = tasks.register('requireTestSources') {
+    doLast {
+        if (sourceSets.test.allJava.files.empty) {
+            throw new GradleException('Architecture verification requires test sources')
+        }
+    }
+}
+tasks.named('test', Test) {
+    dependsOn requireTestSources
+    useJUnitPlatform()
+    ignoreFailures = false
+    filter { failOnNoMatchingTests = true }
+    afterSuite { descriptor, result ->
+        if (descriptor.parent == null && result.testCount == 0) {
+            throw new GradleException('Architecture verification executed zero tests')
+        }
+    }
+}
