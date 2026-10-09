@@ -24,7 +24,7 @@ English | [简体中文](./README.zh-CN.md)
 
 **Java Skills** is a curated collection of Agent Skills for AI coding agents, part of the [Full Stack Skills](https://github.com/partme-ai/full-stack-skills) ecosystem maintained by [PartMe.AI](https://github.com/partme-ai).
 
-This package includes **35 registered skills**. Each skill is a self-contained `SKILL.md` file that AI agents load on-demand.
+This package includes **36 registered skills**. Each skill is a self-contained `SKILL.md` file that AI agents load on-demand.
 
 ## 📦 Install
 
@@ -38,10 +38,11 @@ Or install specific skills:
 npx skills add full-stack-skills/java-skills --skill <skill-name>
 ```
 
-## 🎯 Skills (35)
+## 🎯 Skills (36)
 
 | Skill | Description |
 |-------|-------------|
+| [archunit](skills/archunit/SKILL.md) | Native Maven/Gradle architecture tests with explicit import coverage and verified dependency boundaries |
 | `java-code-comments` | Java code commenting conventions and best practices |
 | `java-conventions` | 统一 Java 项目编码规范与注释规范（SLF4J+Lombok 日志、Bean Lombok 注解选择、判空 Objects/Optional、工具类优先级 Spring→Apache Commons→Hutool→Guava、复杂... |
 | `java-development-manual` | Java development manual and guidelines |

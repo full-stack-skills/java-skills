@@ -24,7 +24,7 @@
 
 **Java 技能** 是一组 AI 编码智能体技能，属于 [Full Stack Skills](https://github.com/partme-ai/full-stack-skills) 生态，由 [PartMe.AI](https://github.com/partme-ai) 维护。
 
-本包包含 **35 个已登记技能**。每个技能是一个独立的 `SKILL.md` 文件，AI 智能体按需加载。
+本包包含 **36 个已登记技能**。每个技能是一个独立的 `SKILL.md` 文件，AI 智能体按需加载。
 
 ## 📦 安装
 
@@ -38,10 +38,11 @@ npx skills add full-stack-skills/java-skills
 npx skills add full-stack-skills/java-skills --skill <skill-name>
 ```
 
-## 🎯 技能列表 (35)
+## 🎯 技能列表 (36)
 
 | 技能 | 描述 |
 |------|------|
+| [archunit](skills/archunit/SKILL.md) | Maven/Gradle 原生架构测试、生产类导入覆盖及依赖边界验证 |
 | `java-code-comments` | Java 代码注释规范与最佳实践 |
 | `java-conventions` | 统一 Java 项目编码规范与注释规范（SLF4J+Lombok 日志、Bean Lombok 注解选择、判空 Objects/Optional、工具类优先级 Spring→Apache Commons→Hutool→Guava、复杂... |
 | `java-development-manual` | Java 开发手册与指南 |
