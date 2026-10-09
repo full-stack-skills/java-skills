@@ -1,0 +1,19 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< example.order:maven-order-service >------------------
+[INFO] Building maven-order-service 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ maven-order-service ---
+[INFO] skip non existing resourceDirectory /workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ maven-order-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 4 source files with javac [debug release 21] to target/classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.735 s
+[INFO] Finished at: 2026-10-09T18:23:14Z
+[INFO] ------------------------------------------------------------------------

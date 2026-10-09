@@ -1,0 +1,22 @@
+{
+  "command": [
+    "./mvnw",
+    "-B",
+    "-Dtest=ArchitectureRulesTest",
+    "test"
+  ],
+  "cwd": "/workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service",
+  "exit": 1,
+  "started_epoch": 1791570135.7864544,
+  "elapsed": 15.327903509140015,
+  "xml": [
+    "TEST-example.order.ArchitectureRulesTest.xml"
+  ],
+  "sha256": {
+    ".mvn/wrapper/maven-wrapper.properties": "fb35ac0fc2cfe48ba099746c52099523693a952e0d4ef0a346fa5627e077a764",
+    "mvnw": "7e6e5d26712efd78140f2f63dafe8d17028f6c5c97ac1f746a043110b7a1d9ad",
+    "mvnw.cmd": "3dc8d558cc15e5051a9ef3778099c6a8bcd83320ba0383ece14811194d08d730",
+    "pom.xml": "44c957fbc497f78f894f8e2cb2dfc2853fbdcce419497fa3480595b9b2f6f039",
+    "src/test/java/example/order/ArchitectureRulesTest.java": "07de3e8dc50fcc1981a3d10c748371212e62e3432d0fea8e01a4921199e21291"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "command": [
+    "./mvnw",
+    "-B",
+    "-Dtest=ArchitectureRulesTest",
+    "test"
+  ],
+  "cwd": "/tmp/archunit-maven-empty-import",
+  "exit": 1,
+  "started_epoch": 1791570240.0021732,
+  "elapsed": 4.8155198097229,
+  "xml": [
+    "TEST-example.order.ArchitectureRulesTest.xml"
+  ],
+  "sha256": {
+    ".mvn/wrapper/maven-wrapper.properties": "fb35ac0fc2cfe48ba099746c52099523693a952e0d4ef0a346fa5627e077a764",
+    "mvnw": "7e6e5d26712efd78140f2f63dafe8d17028f6c5c97ac1f746a043110b7a1d9ad",
+    "mvnw.cmd": "3dc8d558cc15e5051a9ef3778099c6a8bcd83320ba0383ece14811194d08d730",
+    "pom.xml": "44c957fbc497f78f894f8e2cb2dfc2853fbdcce419497fa3480595b9b2f6f039",
+    "src/main/java/example/order/application/OrderService.java": "21a8055e3e6ce0361f610a97832dc595ba90092fefb4b48fdc8fbbc5e525ac0c",
+    "src/main/java/example/order/domain/Order.java": "e48927b5833b35e63b6134123eaad667a418d3ead3f5f66deefe3639b6876f2e",
+    "src/main/java/example/order/infrastructure/JdbcOrderRepository.java": "097e7edbc91215a32bacdc84fe06cf52c7901d626e2f7ec7c57c6856d658213f",
+    "src/main/java/example/order/web/OrderController.java": "f53323827dcf1ffddc128969795d19dbd44a64384968dd0af21ccc7a2454f7f9",
+    "src/test/java/example/order/ArchitectureRulesTest.java": "8d044480fafccc785e512593f4c781007c41a45085b302c440de3065ff0f24fa"
+  }
+}

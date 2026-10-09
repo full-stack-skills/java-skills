@@ -1,0 +1,14 @@
+[
+  {
+    "Package": "openjdk-21-jdk-headless",
+    "Version": "21.0.12.1+1-1~deb13u1",
+    "Filename": "pool/main/o/openjdk-21/openjdk-21-jdk-headless_21.0.12.1+1-1~deb13u1_amd64.deb",
+    "SHA256": "f3abafb6c644b03df042824e707cd211ea33254761d7f7b75be3f8dc0df97c7a"
+  },
+  {
+    "Package": "openjdk-21-jre-headless",
+    "Version": "21.0.12.1+1-1~deb13u1",
+    "Filename": "pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.12.1+1-1~deb13u1_amd64.deb",
+    "SHA256": "e95f36193e45464ac758e5436f940bf3eaecc77de67188275a42104f58aa7674"
+  }
+]
