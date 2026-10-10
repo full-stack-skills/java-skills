@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="example.contract.StructuralContractTest" tests="4" skipped="0" failures="1" errors="0" timestamp="2026-10-10T19:22:57.581Z" hostname="eac806d90622" time="0.062">
+  <properties/>
+  <testcase name="stateDependenciesEnterThroughAggregate()" classname="example.contract.StructuralContractTest" time="0.026"/>
+  <testcase name="packagesAreAcyclic()" classname="example.contract.StructuralContractTest" time="0.025">
+    <failure message="java.lang.AssertionError: Architecture Violation [Priority: MEDIUM] - Rule 'ARCH-JAVA-003 app/domain package slices must be acyclic' was violated (1 times):&#10;Cycle detected: Slice app -&gt; &#10;                Slice domain -&gt; &#10;                Slice app&#10;  1. Dependencies of Slice app&#10;    - Method &lt;example.contract.app.AppService.cancelTask()&gt; calls method &lt;example.contract.domain.Aggregate.cancel()&gt; in (AppService.java:3)&#10;  2. Dependencies of Slice domain&#10;    - Field &lt;example.contract.domain.Aggregate.coordinator&gt; has type &lt;example.contract.app.AppService&gt; in (Aggregate.java:0)" type="java.lang.AssertionError">java.lang.AssertionError: Architecture Violation [Priority: MEDIUM] - Rule 'ARCH-JAVA-003 app/domain package slices must be acyclic' was violated (1 times):
+Cycle detected: Slice app -&gt; 
+                Slice domain -&gt; 
+                Slice app
+  1. Dependencies of Slice app
+    - Method &lt;example.contract.app.AppService.cancelTask()&gt; calls method &lt;example.contract.domain.Aggregate.cancel()&gt; in (AppService.java:3)
+  2. Dependencies of Slice domain
+    - Field &lt;example.contract.domain.Aggregate.coordinator&gt; has type &lt;example.contract.app.AppService&gt; in (Aggregate.java:0)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.assertNoViolation(ArchRule.java:94)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.check(ArchRule.java:86)
+	at com.tngtech.archunit.lang.ArchRule$Factory$SimpleArchRule.check(ArchRule.java:165)
+	at com.tngtech.archunit.library.dependencies.SliceRule.check(SliceRule.java:81)
+	at example.contract.StructuralContractTest.packagesAreAcyclic(StructuralContractTest.java:35)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="importCoverage()" classname="example.contract.StructuralContractTest" time="0.002"/>
+  <testcase name="appTypesUseServiceSuffix()" classname="example.contract.StructuralContractTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>

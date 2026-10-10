@@ -14,3 +14,11 @@ Record rule ID/version, exact tool versions, production import roots, expected c
 | Responsibility/business meaning | Human review required; dependency graphs do not prove business correctness |
 
 Do not enable `allowEmptyShould(true)`, broad ignores, automatic baselines or new exemptions to turn a failure green. Exceptions require authorized owner, reason, exact rule/config digest, scope and expiry. Expiry or rule/config changes put an exception back into pending review; new violations still fail. Prefer repairing dependencies. Bytecode imports do not capture dynamic reflection, configuration wiring or runtime behavior; report these limits.
+
+## Executable cycle, naming and aggregate-state example
+
+The separate [structural contract](../examples/maven-order-service/structural-contract.md) maps contract clauses to native rules and pending behavior obligations. Both existing builds carry identical `example.contract` sources and `StructuralContractTest`: ARCH-JAVA-003 (package cycles), ARCH-JAVA-004 (app type naming), and ARCH-JAVA-005 (custom condition restricting direct dependencies on the declared State type). The custom condition reports ArchUnit's concrete dependency description. Legal AppService→Aggregate coordination passes; direct AppService→State fails while still compiling.
+
+Select `StructuralContractTest` explicitly: Maven `./mvnw -B -Dtest=StructuralContractTest test`; Gradle `./gradlew test --tests 'example.contract.StructuralContractTest' --rerun-tasks`. Require 4 tests and complete import inventory. The original 3-test `ArchitectureRulesTest` result covers only order-service; running both classes gives 7 tests. See [native structural evidence](../examples/verification/structural/README.md).
+
+For a real project, write its approved contract→rule→test-obligation table before adapting the fixture. Record structural executions separately from invariant/transition behavior tests that remain **NotRun**. Example obligation labels do not replace the engine's digest-derived IDs. Standard-library allowlisting in ARCH-JAVA-002 permits Java IO and does not establish purity. These tests establish neither API compatibility nor authenticated cross-guard evidence.

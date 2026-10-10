@@ -1,0 +1,31 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :requireTestSources
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test FAILED
+
+StructuralContractTest > importCoverage() FAILED
+    org.opentest4j.AssertionFailedError at StructuralContractTest.java:26
+
+StructuralContractTest > appTypesUseServiceSuffix() FAILED
+    java.lang.AssertionError at StructuralContractTest.java:42
+
+4 tests completed, 2 failed
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':test'.
+> There were failing tests. See the report at: file:///workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service/build/reports/tests/test/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+BUILD FAILED in 5s
+4 actionable tasks: 4 executed

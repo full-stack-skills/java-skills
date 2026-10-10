@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="example.contract.StructuralContractTest" time="0.498" tests="4" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service/target/test-classes:/workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service/target/classes:/workspace/guard-toolchain/maven/repository/com/tngtech/archunit/archunit/1.4.1/archunit-1.4.1.jar:/workspace/guard-toolchain/maven/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/workspace/guard-toolchain/maven/repository/org/junit/jupiter/junit-jupiter/5.11.4/junit-jupiter-5.11.4.jar:/workspace/guard-toolchain/maven/repository/org/junit/jupiter/junit-jupiter-api/5.11.4/junit-jupiter-api-5.11.4.jar:/workspace/guard-toolchain/maven/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/workspace/guard-toolchain/maven/repository/org/junit/platform/junit-platform-commons/1.11.4/junit-platform-commons-1.11.4.jar:/workspace/guard-toolchain/maven/repository/org/junit/jupiter/junit-jupiter-params/5.11.4/junit-jupiter-params-5.11.4.jar:/workspace/guard-toolchain/maven/repository/org/junit/jupiter/junit-jupiter-engine/5.11.4/junit-jupiter-engine-5.11.4.jar:/workspace/guard-toolchain/maven/repository/org/junit/platform/junit-platform-launcher/1.11.4/junit-platform-launcher-1.11.4.jar:/workspace/guard-toolchain/maven/repository/org/junit/platform/junit-platform-engine/1.11.4/junit-platform-engine-1.11.4.jar:/workspace/guard-toolchain/maven/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:"/>
+    <property name="java.vm.vendor" value="Debian"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://tracker.debian.org/openjdk-21"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="/workspace/guard-toolchain/jdk21/usr/lib/jvm/java-21-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service/target/surefire/surefirebooter-20261010192238375_3.jar /workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service/target/surefire 2026-10-10T19-22-38_326-jvmRun1 surefire-20261010192238375_1tmp surefire_0-20261010192238375_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="StructuralContractTest"/>
+    <property name="surefire.test.class.path" value="/workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service/target/test-classes:/workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service/target/classes:/workspace/guard-toolchain/maven/repository/com/tngtech/archunit/archunit/1.4.1/archunit-1.4.1.jar:/workspace/guard-toolchain/maven/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/workspace/guard-toolchain/maven/repository/org/junit/jupiter/junit-jupiter/5.11.4/junit-jupiter-5.11.4.jar:/workspace/guard-toolchain/maven/repository/org/junit/jupiter/junit-jupiter-api/5.11.4/junit-jupiter-api-5.11.4.jar:/workspace/guard-toolchain/maven/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/workspace/guard-toolchain/maven/repository/org/junit/platform/junit-platform-commons/1.11.4/junit-platform-commons-1.11.4.jar:/workspace/guard-toolchain/maven/repository/org/junit/jupiter/junit-jupiter-params/5.11.4/junit-jupiter-params-5.11.4.jar:/workspace/guard-toolchain/maven/repository/org/junit/jupiter/junit-jupiter-engine/5.11.4/junit-jupiter-engine-5.11.4.jar:/workspace/guard-toolchain/maven/repository/org/junit/platform/junit-platform-launcher/1.11.4/junit-platform-launcher-1.11.4.jar:/workspace/guard-toolchain/maven/repository/org/junit/platform/junit-platform-engine/1.11.4/junit-platform-engine-1.11.4.jar:/workspace/guard-toolchain/maven/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/agent"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="/workspace/guard-toolchain/jdk21/usr/lib/jvm/java-21-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service/target/surefire/surefirebooter-20261010192238375_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.12.1+1-1-deb13u1-Debian"/>
+    <property name="user.name" value="agent"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.18.44"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/workspace/guard-toolchain/maven/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.debian.org/openjdk-21"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="21.0.12.1"/>
+    <property name="user.dir" value="/workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Debian"/>
+    <property name="java.vm.version" value="21.0.12.1+1-1-deb13u1-Debian"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="maven.repo.local" value="/workspace/guard-toolchain/maven/repository"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="stateDependenciesEnterThroughAggregate" classname="example.contract.StructuralContractTest" time="0.034">
+    <failure message="Architecture Violation [Priority: MEDIUM] - Rule &apos;ARCH-JAVA-005 only Aggregate and State may depend directly on State&apos; was violated (1 times):&#10;Method &lt;example.contract.app.AppService.cancelTask()&gt; calls method &lt;example.contract.domain.State.reset()&gt; in (AppService.java:3)" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: 
+Architecture Violation [Priority: MEDIUM] - Rule 'ARCH-JAVA-005 only Aggregate and State may depend directly on State' was violated (1 times):
+Method <example.contract.app.AppService.cancelTask()> calls method <example.contract.domain.State.reset()> in (AppService.java:3)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.assertNoViolation(ArchRule.java:94)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.check(ArchRule.java:86)
+	at com.tngtech.archunit.lang.ArchRule$Factory$SimpleArchRule.check(ArchRule.java:165)
+	at example.contract.StructuralContractTest.stateDependenciesEnterThroughAggregate(StructuralContractTest.java:55)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="packagesAreAcyclic" classname="example.contract.StructuralContractTest" time="0.021"/>
+  <testcase name="importCoverage" classname="example.contract.StructuralContractTest" time="0.003"/>
+  <testcase name="appTypesUseServiceSuffix" classname="example.contract.StructuralContractTest" time="0.01"/>
+</testsuite>

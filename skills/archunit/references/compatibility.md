@@ -18,7 +18,7 @@ Runtime vendor/build was read from the reused installation and its Debian downlo
 
 ## Evidence requirements
 
-Both examples use ArchUnit core with Jupiter methods, not the ArchUnit-specific engine. A passing phase requires three executed tests (coverage, ARCH-JAVA-001, ARCH-JAVA-002), zero failures/errors/skips and exact coverage of all four production classes excluding tests. The negative control changes only a controller field, successfully compiles, then fails ARCH-JAVA-001; repair restores the original source.
+Both examples use ArchUnit core with Jupiter methods, not the ArchUnit-specific engine. For the original order-service scope, a passing phase requires three executed tests (coverage, ARCH-JAVA-001, ARCH-JAVA-002), zero failures/errors/skips and exact coverage of all four production classes excluding tests. The negative control changes only a controller field, successfully compiles, then fails ARCH-JAVA-001; repair restores the original source.
 
 Evidence records actual wrapper commands and source/config SHA-256 in phase `run.json` files. Dependencies were fetched using environment proxy settings and shared caches. Reusing cached, checksum-verified distributions is recorded explicitly; a cold download on another network is not claimed.
 
@@ -40,3 +40,7 @@ Only the exact Linux amd64 Debian JDK21 build above, Java release21, ArchUnit1.4
 | Omitted infrastructure imports | exit1, coverage fails (1/3) | exit1, coverage fails (1/3) | Coverage incomplete, unverified |
 
 [Raw Maven evidence](../examples/verification/maven/README.md) and [raw Gradle evidence](../examples/verification/gradle/README.md) include commands, exits, XML and SHA-256. The only operational source change in pass→violation is the controller's real infrastructure dependency; repair restores it. Rule/test/build/wrapper hashes remain unchanged. These results do not establish compatibility of Java17, newer tools, frameworks or a target project's own architecture.
+
+## Additional structural scope (2026-10-10)
+
+The same pins qualify the separate `StructuralContractTest` scope (4 tests) for ARCH-JAVA-003/004/005. Its [fresh native evidence](../examples/verification/structural/README.md) records selected commands, compile-pass violations, repair and missing-State import coverage. This extension uses the already qualified local Maven/Gradle distributions directly; wrappers and dependency pins are unchanged. The historical 3-test matrix above does not cover this scope.

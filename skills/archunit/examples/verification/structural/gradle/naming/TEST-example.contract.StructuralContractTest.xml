@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="example.contract.StructuralContractTest" tests="4" skipped="0" failures="2" errors="0" timestamp="2026-10-10T19:23:08.276Z" hostname="eac806d90622" time="0.071">
+  <properties/>
+  <testcase name="stateDependenciesEnterThroughAggregate()" classname="example.contract.StructuralContractTest" time="0.026"/>
+  <testcase name="packagesAreAcyclic()" classname="example.contract.StructuralContractTest" time="0.02"/>
+  <testcase name="importCoverage()" classname="example.contract.StructuralContractTest" time="0.007">
+    <failure message="org.opentest4j.AssertionFailedError: Structural contract requires every declared production type, including State ==&gt; expected: &lt;[example.contract.domain.Aggregate, example.contract.domain.State, example.contract.app.AppService]&gt; but was: &lt;[example.contract.app.Coordinator, example.contract.domain.Aggregate, example.contract.domain.State, example.contract.app.AppService]&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Structural contract requires every declared production type, including State ==&gt; expected: &lt;[example.contract.domain.Aggregate, example.contract.domain.State, example.contract.app.AppService]&gt; but was: &lt;[example.contract.app.Coordinator, example.contract.domain.Aggregate, example.contract.domain.State, example.contract.app.AppService]&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at app//example.contract.StructuralContractTest.importCoverage(StructuralContractTest.java:26)
+	at java.base@21.0.12.1/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.12.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.12.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="appTypesUseServiceSuffix()" classname="example.contract.StructuralContractTest" time="0.014">
+    <failure message="java.lang.AssertionError: Architecture Violation [Priority: MEDIUM] - Rule 'ARCH-JAVA-004 app types must end with Service' was violated (1 times):&#10;Class &lt;example.contract.app.Coordinator&gt; does not have simple name ending with 'Service' in (AppService.java:0)" type="java.lang.AssertionError">java.lang.AssertionError: Architecture Violation [Priority: MEDIUM] - Rule 'ARCH-JAVA-004 app types must end with Service' was violated (1 times):
+Class &lt;example.contract.app.Coordinator&gt; does not have simple name ending with 'Service' in (AppService.java:0)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.assertNoViolation(ArchRule.java:94)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.check(ArchRule.java:86)
+	at com.tngtech.archunit.lang.ArchRule$Factory$SimpleArchRule.check(ArchRule.java:165)
+	at example.contract.StructuralContractTest.appTypesUseServiceSuffix(StructuralContractTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>

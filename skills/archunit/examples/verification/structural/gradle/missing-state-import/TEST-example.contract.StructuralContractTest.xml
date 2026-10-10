@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="example.contract.StructuralContractTest" tests="4" skipped="0" failures="1" errors="0" timestamp="2026-10-10T19:23:31.814Z" hostname="eac806d90622" time="0.063">
+  <properties/>
+  <testcase name="stateDependenciesEnterThroughAggregate()" classname="example.contract.StructuralContractTest" time="0.024"/>
+  <testcase name="packagesAreAcyclic()" classname="example.contract.StructuralContractTest" time="0.019"/>
+  <testcase name="importCoverage()" classname="example.contract.StructuralContractTest" time="0.008">
+    <failure message="org.opentest4j.AssertionFailedError: Structural contract requires every declared production type, including State ==&gt; expected: &lt;[example.contract.domain.State, example.contract.app.AppService, example.contract.domain.Aggregate]&gt; but was: &lt;[example.contract.domain.Aggregate, example.contract.app.AppService]&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Structural contract requires every declared production type, including State ==&gt; expected: &lt;[example.contract.domain.State, example.contract.app.AppService, example.contract.domain.Aggregate]&gt; but was: &lt;[example.contract.domain.Aggregate, example.contract.app.AppService]&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at app//example.contract.StructuralContractTest.importCoverage(StructuralContractTest.java:27)
+	at java.base@21.0.12.1/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base@21.0.12.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.12.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="appTypesUseServiceSuffix()" classname="example.contract.StructuralContractTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>

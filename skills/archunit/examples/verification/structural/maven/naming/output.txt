@@ -1,0 +1,83 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< example.order:maven-order-service >------------------
+[INFO] Building maven-order-service 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ maven-order-service ---
+[INFO] skip non existing resourceDirectory /workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ maven-order-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 7 source files with javac [debug release 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ maven-order-service ---
+[INFO] skip non existing resourceDirectory /workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ maven-order-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ maven-order-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running example.contract.StructuralContractTest
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+[ERROR] Tests run: 4, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.442 s <<< FAILURE! -- in example.contract.StructuralContractTest
+[ERROR] example.contract.StructuralContractTest.importCoverage -- Time elapsed: 0.005 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Structural contract requires every declared production type, including State ==> expected: <[example.contract.domain.State, example.contract.domain.Aggregate, example.contract.app.AppService]> but was: <[example.contract.app.Coordinator, example.contract.domain.Aggregate, example.contract.domain.State, example.contract.app.AppService]>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at example.contract.StructuralContractTest.importCoverage(StructuralContractTest.java:26)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] example.contract.StructuralContractTest.appTypesUseServiceSuffix -- Time elapsed: 0.010 s <<< FAILURE!
+java.lang.AssertionError: 
+Architecture Violation [Priority: MEDIUM] - Rule 'ARCH-JAVA-004 app types must end with Service' was violated (1 times):
+Class <example.contract.app.Coordinator> does not have simple name ending with 'Service' in (AppService.java:0)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.assertNoViolation(ArchRule.java:94)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.check(ArchRule.java:86)
+	at com.tngtech.archunit.lang.ArchRule$Factory$SimpleArchRule.check(ArchRule.java:165)
+	at example.contract.StructuralContractTest.appTypesUseServiceSuffix(StructuralContractTest.java:42)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   StructuralContractTest.appTypesUseServiceSuffix:42 Architecture Violation [Priority: MEDIUM] - Rule 'ARCH-JAVA-004 app types must end with Service' was violated (1 times):
+Class <example.contract.app.Coordinator> does not have simple name ending with 'Service' in (AppService.java:0)
+[ERROR]   StructuralContractTest.importCoverage:26 Structural contract requires every declared production type, including State ==> expected: <[example.contract.domain.State, example.contract.domain.Aggregate, example.contract.app.AppService]> but was: <[example.contract.app.Coordinator, example.contract.domain.Aggregate, example.contract.domain.State, example.contract.app.AppService]>
+[INFO] 
+[ERROR] Tests run: 4, Failures: 2, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.856 s
+[INFO] Finished at: 2026-10-10T19:22:34Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project maven-order-service: There are test failures.
+[ERROR] 
+[ERROR] See /workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service/target/surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

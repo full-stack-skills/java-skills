@@ -1,0 +1,32 @@
+{
+  "command": [
+    "/workspace/guard-toolchain/maven/apache-maven-3.9.9/bin/mvn",
+    "-B",
+    "-o",
+    "-s",
+    "/workspace/guard-toolchain/maven/settings.xml",
+    "-Dmaven.repo.local=/workspace/guard-toolchain/maven/repository",
+    "-Dtest=StructuralContractTest",
+    "test"
+  ],
+  "cwd": "/workspace/guard-implementation/java-skills/skills/archunit/examples/maven-order-service",
+  "started_utc": "2026-10-10T19:20:15.089529+00:00",
+  "sha256": {
+    ".mvn/wrapper/maven-wrapper.properties": "fb35ac0fc2cfe48ba099746c52099523693a952e0d4ef0a346fa5627e077a764",
+    "README.md": "992dd3ecd0d269b6ee51b6a3a5618a11003ec782ebb68f3e8b3302b82e2273a0",
+    "architecture-contract.md": "366eea9462abf229b243beb9fad36a6c29854811e15ec0f92312b8dde83c628d",
+    "mvnw": "7e6e5d26712efd78140f2f63dafe8d17028f6c5c97ac1f746a043110b7a1d9ad",
+    "mvnw.cmd": "3dc8d558cc15e5051a9ef3778099c6a8bcd83320ba0383ece14811194d08d730",
+    "pom.xml": "44c957fbc497f78f894f8e2cb2dfc2853fbdcce419497fa3480595b9b2f6f039",
+    "src/main/java/example/order/application/OrderService.java": "21a8055e3e6ce0361f610a97832dc595ba90092fefb4b48fdc8fbbc5e525ac0c",
+    "src/main/java/example/order/domain/Order.java": "e48927b5833b35e63b6134123eaad667a418d3ead3f5f66deefe3639b6876f2e",
+    "src/main/java/example/order/infrastructure/JdbcOrderRepository.java": "097e7edbc91215a32bacdc84fe06cf52c7901d626e2f7ec7c57c6856d658213f",
+    "src/main/java/example/order/web/OrderController.java": "f53323827dcf1ffddc128969795d19dbd44a64384968dd0af21ccc7a2454f7f9",
+    "src/test/java/example/contract/StructuralContractTest.java": "1084cde2c3c2a03811a93faf19e2743d07e731102436f24d1e92f05f9ae64d44",
+    "src/test/java/example/order/ArchitectureRulesTest.java": "07de3e8dc50fcc1981a3d10c748371212e62e3432d0fea8e01a4921199e21291"
+  },
+  "exit": 1,
+  "xml": [
+    "TEST-example.contract.StructuralContractTest.xml"
+  ]
+}

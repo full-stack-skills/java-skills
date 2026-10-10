@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="example.contract.StructuralContractTest" tests="4" skipped="0" failures="1" errors="0" timestamp="2026-10-10T19:23:18.783Z" hostname="eac806d90622" time="0.072">
+  <properties/>
+  <testcase name="stateDependenciesEnterThroughAggregate()" classname="example.contract.StructuralContractTest" time="0.029">
+    <failure message="java.lang.AssertionError: Architecture Violation [Priority: MEDIUM] - Rule 'ARCH-JAVA-005 only Aggregate and State may depend directly on State' was violated (1 times):&#10;Method &lt;example.contract.app.AppService.cancelTask()&gt; calls method &lt;example.contract.domain.State.reset()&gt; in (AppService.java:3)" type="java.lang.AssertionError">java.lang.AssertionError: Architecture Violation [Priority: MEDIUM] - Rule 'ARCH-JAVA-005 only Aggregate and State may depend directly on State' was violated (1 times):
+Method &lt;example.contract.app.AppService.cancelTask()&gt; calls method &lt;example.contract.domain.State.reset()&gt; in (AppService.java:3)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.assertNoViolation(ArchRule.java:94)
+	at com.tngtech.archunit.lang.ArchRule$Assertions.check(ArchRule.java:86)
+	at com.tngtech.archunit.lang.ArchRule$Factory$SimpleArchRule.check(ArchRule.java:165)
+	at example.contract.StructuralContractTest.stateDependenciesEnterThroughAggregate(StructuralContractTest.java:55)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="packagesAreAcyclic()" classname="example.contract.StructuralContractTest" time="0.027"/>
+  <testcase name="importCoverage()" classname="example.contract.StructuralContractTest" time="0.003"/>
+  <testcase name="appTypesUseServiceSuffix()" classname="example.contract.StructuralContractTest" time="0.01"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>
