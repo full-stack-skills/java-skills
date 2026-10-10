@@ -1,0 +1,18 @@
+PUBLIC after
+FIELD example.api.PublicApi#valueI [FINAL, PUBLIC]
+METHOD example.api.PublicApi#change(J)J [PUBLIC]
+METHOD example.api.PublicApi#convert(I)I [PUBLIC]
+METHOD example.api.PublicApi#convert(J)J [PUBLIC]
+METHOD example.api.PublicApi#stable()V [PUBLIC, STATIC]
+TYPE example.api.PublicApi [FINAL, PUBLIC]
+DECLARED after
+CONSTRUCTOR example.api.PublicApi#<init>()V [PRIVATE]
+CONSTRUCTOR example.api.VisibleType#<init>()V []
+FIELD example.api.PublicApi#valueI [FINAL, PUBLIC]
+METHOD example.api.PublicApi#change(J)J [PUBLIC]
+METHOD example.api.PublicApi#convert(I)I [PUBLIC]
+METHOD example.api.PublicApi#convert(J)J [PUBLIC]
+METHOD example.api.PublicApi#hide()V [PRIVATE]
+METHOD example.api.PublicApi#stable()V [PUBLIC, STATIC]
+TYPE example.api.PublicApi [FINAL, PUBLIC]
+TYPE example.api.VisibleType []

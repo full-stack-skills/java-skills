@@ -1,0 +1,26 @@
+cwd=/workspace/guard-implementation/java-skills/skills/archunit/examples/gradle-order-service
+command=['/workspace/guard-toolchain/gradle/gradle-8.14.3/bin/gradle', '--offline', '--no-daemon', '--max-workers=1', '--rerun-tasks', 'test', '--tests', 'example.apiobservation.PublicApiObservationTest']
+JAVA_HOME=/workspace/guard-toolchain/jdk21/usr/lib/jvm/java-21-openjdk-amd64
+GRADLE_USER_HOME=/workspace/guard-toolchain/gradle/fixture-home
+exit=0
+seconds=6.088697671890259
+2ec03f9143a633324a8db8bfe8a1176243002cc3d3ea2335255e97ab21235315 build.gradle
+512fe17761d6724df0983701e6828c5bb9a75657b94f933b8591de27e6072e0b gradle/wrapper/gradle-wrapper.properties
+b187b4c52e749f5760afdd6fadc31b2a98ad35fb249bf0dff03b72650f320409 gradlew
+6a70f254ffdaeeed79681b3ca537626286d79157ed73a997c1edd33ed914198f src/main/java/example/contract/app/AppService.java
+1deb2a909d23afa14476691b0865a427d545d966ef5ce650eb931b716f28a977 src/main/java/example/contract/domain/Aggregate.java
+da65b95c202d63c47ae6d89ae0a64e4a5fca34ff40941a138319be781eed0e2d src/main/java/example/contract/domain/State.java
+21a8055e3e6ce0361f610a97832dc595ba90092fefb4b48fdc8fbbc5e525ac0c src/main/java/example/order/application/OrderService.java
+e48927b5833b35e63b6134123eaad667a418d3ead3f5f66deefe3639b6876f2e src/main/java/example/order/domain/Order.java
+097e7edbc91215a32bacdc84fe06cf52c7901d626e2f7ec7c57c6856d658213f src/main/java/example/order/infrastructure/JdbcOrderRepository.java
+f53323827dcf1ffddc128969795d19dbd44a64384968dd0af21ccc7a2454f7f9 src/main/java/example/order/web/OrderController.java
+e19b5b0dfc5afef11fe992f399ae426249e2adde7fd222d047952bec45173a64 src/test/java/example/apiobservation/PublicApiObservationTest.java
+1084cde2c3c2a03811a93faf19e2743d07e731102436f24d1e92f05f9ae64d44 src/test/java/example/contract/StructuralContractTest.java
+07de3e8dc50fcc1981a3d10c748371212e62e3432d0fea8e01a4921199e21291 src/test/java/example/order/ArchitectureRulesTest.java
+32c0b191b8306070994d963132adc24c31b83bb64ebd9e005d0d6b8791f8d5f9 src/test/resources/api/after/PublicApi.java
+98f2d4c2a76069a5dfe78bd2519d51103190931bf7c992053d9c7b5e1438f7bb src/test/resources/api/after/VisibleType.java
+8c5e4bbef993137bf6384456d5ea51e6f527dd1fb1011498185ae54cd29a1f14 src/test/resources/api/before/PublicApi.java
+75fe9892e84675906e06a0c23c3103c64c155e7532750ab83ce28a2722691cd1 src/test/resources/api/before/VisibleType.java
+06d9fb5b38db2407e2d6e1c77b228e7ce9fa3d2e0a959663f407ff75363063d8 src/test/resources/api/legal/PublicApi.java
+75fe9892e84675906e06a0c23c3103c64c155e7532750ab83ce28a2722691cd1 src/test/resources/api/legal/VisibleType.java
+c95a63398b808532cbf4a30683bbd4647046e9f464a87929e0cf32361d22935c src/test/resources/api/profile.txt

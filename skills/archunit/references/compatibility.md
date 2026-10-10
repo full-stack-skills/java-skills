@@ -44,3 +44,7 @@ Only the exact Linux amd64 Debian JDK21 build above, Java release21, ArchUnit1.4
 ## Additional structural scope (2026-10-10)
 
 The same pins qualify the separate `StructuralContractTest` scope (4 tests) for ARCH-JAVA-003/004/005. Its [fresh native evidence](../examples/verification/structural/README.md) records selected commands, compile-pass violations, repair and missing-State import coverage. This extension uses the already qualified local Maven/Gradle distributions directly; wrappers and dependency pins are unchanged. The historical 3-test matrix above does not cover this scope.
+
+## Additional native API observation (2026-10-10)
+
+The same pins execute the separate five-test [declared public API observation](public-api-observation.md) in both builds. It uses native modifiers/descriptors from fixture-only bytecode. Historical three/seven-test results do not qualify this scope, and observation success does not certify API compatibility. See its [raw native evidence](../examples/verification/api/README.md).

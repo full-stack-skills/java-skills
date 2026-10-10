@@ -1,0 +1,7 @@
+side=legal
+profile.sha256=c95a63398b808532cbf4a30683bbd4647046e9f464a87929e0cf32361d22935c
+compiler=21.0.12.1+1-1-deb13u1-Debian
+archunit=1.4.1
+rule.sha256=e19b5b0dfc5afef11fe992f399ae426249e2adde7fd222d047952bec45173a64
+source.sha256={PublicApi.java=06d9fb5b38db2407e2d6e1c77b228e7ce9fa3d2e0a959663f407ff75363063d8, VisibleType.java=75fe9892e84675906e06a0c23c3103c64c155e7532750ab83ce28a2722691cd1}
+class.sha256={example/api/PublicApi.class=f119b8b8040aa2430033f15101b75601ccf715f240c4595ffd5dcddd4fa636d9, example/api/VisibleType.class=c3e5e51105a847ea09e6cdc397021f5ad734119e776edd4f439ee97bf874ef92}

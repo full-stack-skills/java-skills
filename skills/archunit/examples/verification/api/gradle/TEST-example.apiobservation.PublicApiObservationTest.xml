@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="example.apiobservation.PublicApiObservationTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-10-10T19:40:43.742Z" hostname="eac806d90622" time="0.058">
+  <properties/>
+  <testcase name="missingClassAndOmittedImportFailClosed(Path)" classname="example.apiobservation.PublicApiObservationTest" time="0.016"/>
+  <testcase name="staleAndSwappedAssociationsFailClosed(Path)" classname="example.apiobservation.PublicApiObservationTest" time="0.005"/>
+  <testcase name="sameDescriptorPublicToPrivateIsSurfaceRemoval()" classname="example.apiobservation.PublicApiObservationTest" time="0.012"/>
+  <testcase name="signatureOverloadAndModifiersAreNativeFacts()" classname="example.apiobservation.PublicApiObservationTest" time="0.008"/>
+  <testcase name="legalBodyChangePreservesObservedSurface()" classname="example.apiobservation.PublicApiObservationTest" time="0.015"/>
+  <system-out><![CDATA[COMPILE before [-proc:none, --release, 21, -g:none, -classpath, /tmp/api-empty-path-16160564996143166209, -sourcepath, /tmp/api-empty-path-16160564996143166209, -d, build/api-observation/before, src/test/resources/api/before/PublicApi.java, src/test/resources/api/before/VisibleType.java]
+side=before
+profile.sha256=c95a63398b808532cbf4a30683bbd4647046e9f464a87929e0cf32361d22935c
+compiler=21.0.12.1+1-1-deb13u1-Debian
+archunit=1.4.1
+rule.sha256=e19b5b0dfc5afef11fe992f399ae426249e2adde7fd222d047952bec45173a64
+source.sha256={PublicApi.java=8c5e4bbef993137bf6384456d5ea51e6f527dd1fb1011498185ae54cd29a1f14, VisibleType.java=75fe9892e84675906e06a0c23c3103c64c155e7532750ab83ce28a2722691cd1}
+class.sha256={example/api/PublicApi.class=ab1125c93416cb723a3156a076144258895f23327a5e69431d64c309dc76c1e2, example/api/VisibleType.class=c3e5e51105a847ea09e6cdc397021f5ad734119e776edd4f439ee97bf874ef92}
+PUBLIC before
+CONSTRUCTOR example.api.PublicApi#<init>()V [PUBLIC]
+CONSTRUCTOR example.api.VisibleType#<init>()V [PUBLIC]
+FIELD example.api.PublicApi#valueI [PUBLIC]
+METHOD example.api.PublicApi#change(I)I [PUBLIC]
+METHOD example.api.PublicApi#convert(I)I [PUBLIC]
+METHOD example.api.PublicApi#hide()V [PUBLIC]
+METHOD example.api.PublicApi#stable()V [PUBLIC]
+TYPE example.api.PublicApi [PUBLIC]
+TYPE example.api.VisibleType [PUBLIC]
+DECLARED before
+CONSTRUCTOR example.api.PublicApi#<init>()V [PUBLIC]
+CONSTRUCTOR example.api.VisibleType#<init>()V [PUBLIC]
+FIELD example.api.PublicApi#valueI [PUBLIC]
+METHOD example.api.PublicApi#change(I)I [PUBLIC]
+METHOD example.api.PublicApi#convert(I)I [PUBLIC]
+METHOD example.api.PublicApi#hide()V [PUBLIC]
+METHOD example.api.PublicApi#stable()V [PUBLIC]
+TYPE example.api.PublicApi [PUBLIC]
+TYPE example.api.VisibleType [PUBLIC]
+COMPILE after [-proc:none, --release, 21, -g:none, -classpath, /tmp/api-empty-path-15397023330438415487, -sourcepath, /tmp/api-empty-path-15397023330438415487, -d, build/api-observation/after, src/test/resources/api/after/PublicApi.java, src/test/resources/api/after/VisibleType.java]
+side=after
+profile.sha256=c95a63398b808532cbf4a30683bbd4647046e9f464a87929e0cf32361d22935c
+compiler=21.0.12.1+1-1-deb13u1-Debian
+archunit=1.4.1
+rule.sha256=e19b5b0dfc5afef11fe992f399ae426249e2adde7fd222d047952bec45173a64
+source.sha256={PublicApi.java=32c0b191b8306070994d963132adc24c31b83bb64ebd9e005d0d6b8791f8d5f9, VisibleType.java=98f2d4c2a76069a5dfe78bd2519d51103190931bf7c992053d9c7b5e1438f7bb}
+class.sha256={example/api/PublicApi.class=1603c7200c1bdcab6336fa26c43d830dd897fc4067ba286936064f3850a8e537, example/api/VisibleType.class=b8c4ce2794a4e5ff7dbcd089c1825626d1035959c6c7ebe6f17ec9ae1ce7d896}
+PUBLIC after
+FIELD example.api.PublicApi#valueI [FINAL, PUBLIC]
+METHOD example.api.PublicApi#change(J)J [PUBLIC]
+METHOD example.api.PublicApi#convert(I)I [PUBLIC]
+METHOD example.api.PublicApi#convert(J)J [PUBLIC]
+METHOD example.api.PublicApi#stable()V [PUBLIC, STATIC]
+TYPE example.api.PublicApi [FINAL, PUBLIC]
+DECLARED after
+CONSTRUCTOR example.api.PublicApi#<init>()V [PRIVATE]
+CONSTRUCTOR example.api.VisibleType#<init>()V []
+FIELD example.api.PublicApi#valueI [FINAL, PUBLIC]
+METHOD example.api.PublicApi#change(J)J [PUBLIC]
+METHOD example.api.PublicApi#convert(I)I [PUBLIC]
+METHOD example.api.PublicApi#convert(J)J [PUBLIC]
+METHOD example.api.PublicApi#hide()V [PRIVATE]
+METHOD example.api.PublicApi#stable()V [PUBLIC, STATIC]
+TYPE example.api.PublicApi [FINAL, PUBLIC]
+TYPE example.api.VisibleType []
+COMPILE legal [-proc:none, --release, 21, -g:none, -classpath, /tmp/api-empty-path-15532647798333858596, -sourcepath, /tmp/api-empty-path-15532647798333858596, -d, build/api-observation/legal, src/test/resources/api/legal/PublicApi.java, src/test/resources/api/legal/VisibleType.java]
+side=legal
+profile.sha256=c95a63398b808532cbf4a30683bbd4647046e9f464a87929e0cf32361d22935c
+compiler=21.0.12.1+1-1-deb13u1-Debian
+archunit=1.4.1
+rule.sha256=e19b5b0dfc5afef11fe992f399ae426249e2adde7fd222d047952bec45173a64
+source.sha256={PublicApi.java=06d9fb5b38db2407e2d6e1c77b228e7ce9fa3d2e0a959663f407ff75363063d8, VisibleType.java=75fe9892e84675906e06a0c23c3103c64c155e7532750ab83ce28a2722691cd1}
+class.sha256={example/api/PublicApi.class=f119b8b8040aa2430033f15101b75601ccf715f240c4595ffd5dcddd4fa636d9, example/api/VisibleType.class=c3e5e51105a847ea09e6cdc397021f5ad734119e776edd4f439ee97bf874ef92}
+PUBLIC legal
+CONSTRUCTOR example.api.PublicApi#<init>()V [PUBLIC]
+CONSTRUCTOR example.api.VisibleType#<init>()V [PUBLIC]
+FIELD example.api.PublicApi#valueI [PUBLIC]
+METHOD example.api.PublicApi#change(I)I [PUBLIC]
+METHOD example.api.PublicApi#convert(I)I [PUBLIC]
+METHOD example.api.PublicApi#hide()V [PUBLIC]
+METHOD example.api.PublicApi#stable()V [PUBLIC]
+TYPE example.api.PublicApi [PUBLIC]
+TYPE example.api.VisibleType [PUBLIC]
+DECLARED legal
+CONSTRUCTOR example.api.PublicApi#<init>()V [PUBLIC]
+CONSTRUCTOR example.api.VisibleType#<init>()V [PUBLIC]
+FIELD example.api.PublicApi#valueI [PUBLIC]
+METHOD example.api.PublicApi#change(I)I [PUBLIC]
+METHOD example.api.PublicApi#convert(I)I [PUBLIC]
+METHOD example.api.PublicApi#hide()V [PUBLIC]
+METHOD example.api.PublicApi#stable()V [PUBLIC]
+TYPE example.api.PublicApi [PUBLIC]
+TYPE example.api.VisibleType [PUBLIC]
+REJECTED missing or extra compiled fixture class
+REJECTED exact native import coverage required
+REJECTED frozen source association mismatch: before/PublicApi.java
+REJECTED stale/swapped bytecode association: before
+REJECTED frozen source association mismatch: before/PublicApi.java
+REJECTED frozen source association mismatch: before/PublicApi.java
+PUBLIC REMOVED [CONSTRUCTOR example.api.PublicApi#<init>()V, CONSTRUCTOR example.api.VisibleType#<init>()V, METHOD example.api.PublicApi#change(I)I, METHOD example.api.PublicApi#hide()V, TYPE example.api.VisibleType]
+]]></system-out>
+  <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+</testsuite>

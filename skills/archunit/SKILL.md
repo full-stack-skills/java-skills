@@ -30,3 +30,7 @@ Report **verified**, **native violation**, or **unverified**, then command/exit,
 Use [rule guidance](references/architecture-rules.md) for packages, layers, cycles, naming and custom conditions. Business semantics require human review. Document reflection/generated-code limits.
 
 Exceptions need authorized owner, exact scope, rationale, expiry and rule/config digest. Expiry or rule/config changes require renewed review; new violations still fail. Do not add blanket ignores, automatic baselines or empty-match allowances to obtain green results.
+
+## Bounded public API observations
+
+For before/after visibility and declared member changes, use the separately selected [native public API worked example](references/public-api-observation.md). Freeze both source inventories, compile fixture-only inputs with processors disabled, bind class hashes, and require exact native import coverage. Report observed surface changes separately from any approved project enforcement policy; a passing observation test is not compatibility approval.

@@ -16,3 +16,7 @@ The saved Linux run uses Debian OpenJDK21.0.12.1, the same checked-in wrapper, `
 ## Separate structural scope
 
 The [aggregate structural contract](structural-contract.md) adds cycle, naming and explicit static state-access examples under `example.contract`, with a contract→rule→obligation table. Run `./mvnw -B -Dtest=StructuralContractTest test` and require 4 tests including import coverage. The original selected 3-test suite does not check this scope. An unfiltered build executes both suites (7 tests). [Fresh native evidence](../verification/structural/README.md) distinguishes structural execution from behavioral obligations that remain NotRun.
+
+## Separate native public API observation
+
+See [declared public API scope and residuals](../../references/public-api-observation.md). Select `example.apiobservation.PublicApiObservationTest` explicitly (five tests); expected visibility changes are observations, not compatibility approval. Frozen before/after/implementation-only resources live in `src/test/resources/api`. Original rule scopes and pins are unchanged.

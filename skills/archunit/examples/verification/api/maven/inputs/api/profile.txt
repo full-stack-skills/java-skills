@@ -1,0 +1,13 @@
+profile=declared-public-top-level/v1
+compiler=21.0.12.1+1-1-deb13u1-Debian
+archunit=1.4.1
+options=-proc:none --release 21 -g:none -classpath EMPTY -sourcepath EMPTY
+scope=example.api.PublicApi,example.api.VisibleType
+members=declared public methods constructors fields of public types; erased JVM descriptors; native modifiers
+residuals=no inheritance generics compatibility behavior purity ownership dynamic consumers
+before/PublicApi.java=8c5e4bbef993137bf6384456d5ea51e6f527dd1fb1011498185ae54cd29a1f14
+before/VisibleType.java=75fe9892e84675906e06a0c23c3103c64c155e7532750ab83ce28a2722691cd1
+after/PublicApi.java=32c0b191b8306070994d963132adc24c31b83bb64ebd9e005d0d6b8791f8d5f9
+after/VisibleType.java=98f2d4c2a76069a5dfe78bd2519d51103190931bf7c992053d9c7b5e1438f7bb
+legal/PublicApi.java=06d9fb5b38db2407e2d6e1c77b228e7ce9fa3d2e0a959663f407ff75363063d8
+legal/VisibleType.java=75fe9892e84675906e06a0c23c3103c64c155e7532750ab83ce28a2722691cd1
