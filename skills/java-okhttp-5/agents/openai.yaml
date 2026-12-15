@@ -1,0 +1,4 @@
+interface:
+  display_name: "OkHttp 5"
+  short_description: "OkHttp 5.x HTTP client for Java/JVM 8+ and Android 5+"
+  default_prompt: "Use $java-okhttp-5 to help with my current task: OkHttp 5.x HTTP client for Java/JVM 8+ and Android 5+."

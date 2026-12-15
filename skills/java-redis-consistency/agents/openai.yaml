@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Redis 一致性与分布式锁"
+  short_description: "设计缓存键与失效策略，排查旧值回填、锁过期和并发写入风险"
+  default_prompt: "使用 $java-redis-consistency 分析订单缓存旧值回填和持锁者暂停，设计安全的读写路径。"

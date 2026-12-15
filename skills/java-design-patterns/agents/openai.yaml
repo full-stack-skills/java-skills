@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java 设计模式选型"
+  short_description: "按业务变化点选择 GoF 模式，判断何时保留简单分支并验证重构"
+  default_prompt: "使用 $java-design-patterns 评估渠道计价分支是否值得拆分，给出最小改动和回归场景。"

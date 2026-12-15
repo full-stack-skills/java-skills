@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java MQ 可靠投递与消费"
+  short_description: "选择消息系统并设计投递确认、消费幂等、失败隔离与受控重放"
+  default_prompt: "使用 $java-mq-reliability 审查订单事件从事务提交到消费确认的故障窗口和重投方案。"

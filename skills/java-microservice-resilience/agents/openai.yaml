@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java 微服务韧性设计"
+  short_description: "按容量和时限设计限流、隔离、重试、熔断、降级与恢复验证"
+  default_prompt: "使用 $java-microservice-resilience 为订单接口拆分超时预算，安排流量保护、降级与恢复测试。"
