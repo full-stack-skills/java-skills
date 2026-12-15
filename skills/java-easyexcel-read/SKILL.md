@@ -1,6 +1,6 @@
 ---
 name: java-easyexcel-read
-description: 基于 Alibaba EasyExcel（com.alibaba:easyexcel:4.0.3）的 Excel 数据读取技能。覆盖监听器模式（ReadListener/AnalysisEventListener/PageReadListener）、同步读取（doReadSync）、多 Sheet 读取、@ExcelProperty(index/name)匹配、多行表头（headRowNumber）、日期数字自定义转换器（@DateTimeFormat/@NumberFormat/Converter）、监听器异常处理（onException + ExcelDataConvertException）、额外信息读取（批注/超链接/合并单元格，extraRead + CellExtra）、公式和单元格类型（泛型 CellData）、不创建对象的读（以整数为键、字符串为值的 Map 型 ReadListener）、Web 上传读取（MultipartFile→InputStream）。当用户需要解析 Excel（导入数据/批量入库/对账文件/用户上传/Excel 转对象/Excel 转 Map）时使用此技能，不适用于按预制模板填充（改用 java-easyexcel-fill）、不适用于程序化生成 Excel（改用 java-easyexcel-write）。
+description: 使用 EasyExcel 读取 Excel 文件并导入业务数据时选择同步或监听器模式，处理表头、字段转换、逐行异常、分批校验与大文件内存占用。
 license: Apache-2.0
 ---
 

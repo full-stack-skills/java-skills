@@ -1,6 +1,6 @@
 ---
 name: java-mapstruct
-description: MapStruct 最佳实践模式。从官方 Reference Guide 提炼，覆盖 Mapper 三种定义方式(接口/抽象类/default方法)、Spring 注入策略(CONSTRUCTOR推荐/SETTER解决循环依赖)、嵌套映射模式(优先显式子方法，其次用 dot notation 一次性配置)、优先 @Qualifier，其次 @Named 的安全选择、Lombok 集成规则、@MappingComposition 谨慎使用。 纠正 LLM 最常见的错误：用反射 BeanUtils 而非编译期 MapStruct、嵌套映射全写在一个方法、不知 SETTER 解决循环依赖。
+description: 使用 MapStruct 生成 Java 对象映射时配置 Mapper 注入、嵌套属性、集合、空值和更新策略，定位编译期字段遗漏与 Lombok 处理器冲突。
 license: Apache-2.0
 ---
 

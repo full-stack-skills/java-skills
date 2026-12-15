@@ -1,6 +1,6 @@
 ---
 name: java-guava
-description: Google Guava 最佳实践模式。从官方 wiki 提炼，覆盖 Immutable集合的 of/copyOf/builder 三模式与防御性拷贝规则、Cache 选择决策(LoadingCache vs Cache vs Caffeine)、Joiner/Splitter 不可变流水线、CharMatcher 替代正则、Preconditions 格式化消息校验、CaseFormat 命名互转。 纠正 LLM 误用：手写不可变集合、ConcurrentHashMap 替代 Cache、不知 CharMatcher。
+description: Java 项目已有 Google Guava 时选择不可变集合、防御性拷贝、Joiner、Splitter 或本地加载缓存，审查空值与可变对象泄漏。
 license: Apache-2.0
 ---
 

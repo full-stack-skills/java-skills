@@ -1,7 +1,7 @@
 ---
 name: java-maven-snapshot-publication-recovery
 license: Apache-2.0
-description: Use when a Maven SNAPSHOT appears published but fresh consumers fail on missing parents, BOMs, aggregate POMs, transitive modules, metadata/authentication incompatibilities, or partial reactor uploads.
+description: Maven SNAPSHOT 显示发布成功但新消费者解析失败时，检查缺失的父 POM、BOM、聚合模块和传递依赖，按干净仓库验证恢复结果。
 ---
 
 # Maven SNAPSHOT Publication Recovery

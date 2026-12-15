@@ -1,6 +1,6 @@
 ---
 name: java-kafka
-description: Apache Kafka 消息队列技能。覆盖生产者 acks=all/1/0 选择决策、幂等性(enable.idempotence + acks=all)配置、消费者手动提交 offset(enable.auto.commit=false)、DLT死信处理(@RetryableTopic/@DltHandler)、@KafkaListener + 异常处理器(DefaultErrorHandler)、顺序消息(同一Key发同一分区)、事务消息。 纠正 LLM：acks=0 丢消息、auto.commit 漏消息、不处理重复消费、不配置 DLT。
+description: 已选用 Apache Kafka 时配置 Java 生产者 acks 与幂等、消费者 offset 提交、分区顺序及死信处理，排查批次失败和重复投递。跨产品选型和业务补偿另行评估。
 license: Apache-2.0
 ---
 

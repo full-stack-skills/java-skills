@@ -1,6 +1,6 @@
 ---
 name: java-apache-commons
-description: Apache Commons 最佳实践模式。从官方文档提炼，覆盖 Commons Lang3(StringUtils千面判空/isEmpty vs isBlank/Validate抛NullPointerException迁移)、Commons IO(IOUtils.toString大文件陷阱/FileUtils.lineIterator逐行读模式/FilenameUtils.normalize路径规范化)、Commons Collections4(CollectionUtils.union/intersection/subtract集合运算)。 纠正 LLM 误用：混淆 StringUtils.isBlank vs isEmpty、IOUtils.toString 读大文件OOM、不知道 LineIterator 逐行读模式、用 lang 而非 lang3 包名。
+description: 使用 Apache Commons 处理字符串、流、集合、编码、压缩或 CSV 时，按模块核对 Lang、IO 等 API 的空值语义、资源释放和版本差异。
 license: Apache-2.0
 ---
 

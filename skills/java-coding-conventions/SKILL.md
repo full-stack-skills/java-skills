@@ -1,7 +1,7 @@
 ---
 name: java-coding-conventions
 license: Apache-2.0
-description: 统一 Java 项目编码规范与注释规范（SLF4J+Lombok 日志、Bean Lombok 注解选择、判空 Objects/Optional、工具类优先级 Spring→Apache Commons→Hutool→Guava、复杂逻辑用设计模式/简单逻辑不拆分、Controller/Service/ServiceImpl/Mapper 注释一致性）。当需要“按 Java 规范重构/Review/补全注释/统一日志/统一工具类使用/补全 JavaDoc”时使用。
+description: 新增或审查 Java 代码时统一日志、Lombok、判空、工具类复用和注释风格。适合局部编码与可读性检查，专项规约审计按项目手册执行。
 ---
 
 # Java Conventions
@@ -54,7 +54,7 @@ public void updateName(String name) {
 ```
 
 ### 工具类优先级（字符串 / 集合等）
-- 优先级：Spring → Apache Commons → Hutool → Guava。
+- 先沿用同模块的惯例。已有依赖功能等价且无惯例时，优先顺序为 Spring → Apache Commons → Hutool → Guava。
 - 在已有依赖满足的前提下，避免为了一个小工具方法引入新依赖。
 - 当同类工具同时存在时，统一团队选择，避免到处混用。
 

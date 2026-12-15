@@ -1,7 +1,7 @@
 ---
 name: java-maven-multi-branch-license-gate-hardening
 license: Apache-2.0
-description: Use when hardening or auditing license evidence, SBOM generation, full Maven Reactor verification, commit and push proof, or CI completion across multiple maintenance branches.
+description: 在多分支 Maven 项目建立或修复许可证与 SBOM 检查时，核对 Reactor 全量覆盖、证据保存、分支同步和 CI 门禁。
 ---
 
 # Multi-branch License Gate Hardening

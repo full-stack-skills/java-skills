@@ -1,7 +1,7 @@
 ---
 name: java-maven-release-validation
 license: Apache-2.0
-description: Validate multi-branch Maven releases end to end, including branch-specific JDK/Maven contracts, source tests, Git remote synchronization, sequential repository publication, and isolated clean-cache downstream consumption. Use for Maven release readiness, private-repository publication, or release evidence audits; do not use for ordinary local builds.
+description: 验收多分支 Maven 发布时逐条核实分支对应的 JDK、构建测试、远端提交、制品可用性与消费者解析结果，区分验证和发布操作。
 ---
 
 # Maven Release Validation

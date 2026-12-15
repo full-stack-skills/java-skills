@@ -1,6 +1,6 @@
 ---
 name: java-mybatis
-description: MyBatis 核心 ORM 技能。覆盖 XML vs 注解 SQL选择、ResultMap复用(extends)、关联查询(association/collection join vs 嵌套select/N+1决策)、分页插件配置、#和$的SQL注入防护、动态SQL(if/where/set/foreach/choose)最佳实践、columnPrefix解决同表多次JOIN。 当用户编写 MyBatis Mapper XML、处理关联查询、配置分页、防范SQL注入时使用。
+description: 使用 MyBatis 编写 XML 或注解 SQL，配置 ResultMap、关联查询、分页和参数绑定，排查映射缺失、N+1 查询与动态 SQL 问题。
 license: Apache-2.0
 ---
 

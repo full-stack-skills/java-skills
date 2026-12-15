@@ -1,7 +1,7 @@
 ---
 name: java-license-compliance-triage
 license: Apache-2.0
-description: Review dependency-license reports, reduce false positives, and produce evidence-backed compliance triage when commercial use, source-disclosure obligations, multi-license expressions, or exact-coordinate exceptions must be assessed. Use for engineering compliance review; do not present the result as legal advice.
+description: 审查 Java 依赖许可证报告，核对制品来源、授权文本、分发场景和误报证据。适用于单项依赖风险分级与待确认事项整理。
 ---
 
 # License Compliance Triage

@@ -1,6 +1,6 @@
 ---
 name: java-caffeine
-description: Caffeine JVM 本地缓存技能。覆盖本地缓存 vs 远程缓存(Redis)选择决策树、expireAfterWrite vs expireAfterAccess vs refreshAfterWrite 三种过期策略对比与组合规则(刷新间隔短于过期间隔)、CacheLoader加载与reload异步刷新模式、Spring Cache @Cacheable集成、maximumSize驱逐策略、recordStats缓存统计。 纠正 LLM：用 ConcurrentHashMap+手动过期、所有缓存走Redis、refreshAfterWrite 大于 expireAfterWrite导致永远不刷新、CacheLoader返回null导致缓存穿透。
+description: 在 Java 使用 Caffeine 实现 JVM 本地缓存，选择容量、过期与刷新策略，排查加载阻塞、缓存穿透和失效问题。跨节点一致性另行评估。
 license: Apache-2.0
 ---
 

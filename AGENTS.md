@@ -17,7 +17,7 @@
 
 ## 4. 内容与引用
 
-- `description` 用一行说明适用任务和触发条件。入口少于 500 行，更严格的库内要求优先。长资料、示例和脚本分别放在本技能的 `references/`、`examples/`、`scripts/`。保留来源和许可。
+- `description` 用一行说明适用任务和触发条件。通常 50–150 字，说明任务和技术边界，尤其要区分业务设计与客户端操作。入口少于 500 行，更严格的库内要求优先。长资料、示例和脚本分别放在本技能的 `references/`、`examples/`、`scripts/`。保留来源和许可。
 - 技能应能单独安装。内部资源可用相对路径，跨技能禁止引用兄弟目录。挂载脚本按 `/mnt/skills/user/<name>/scripts/` 引用。需要交给本库其他技能时，写出真实标识和对应安装命令，例如 `npx skills add full-stack-skills/java-skills --skill java-coding-conventions`。
 
 ## 5. 新增、改名与兼容
@@ -27,4 +27,4 @@
 
 ## 6. 验证与交付
 
-在库根目录运行 `python3 scripts/lint_skills.py`。核对名称唯一性、目录与声明、登记范围和引用，再验证受影响的示例。交付时列出名称变化、已做的验证和需下游迁移的调用。安装、提交与发布按授权执行。
+在库根目录运行 `python3 scripts/lint_skills.py` 与 `python3 scripts/check_discovery.py`。核对名称唯一性、目录与声明、登记范围和引用，再验证受影响的示例。交付时列出名称变化、已做的验证和需下游迁移的调用。安装、提交与发布按授权执行。
